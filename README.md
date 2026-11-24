@@ -124,6 +124,7 @@ make system SYSTEM_PACKAGES="pacman docker"
 | `rofi` | `~/.config/rofi` |
 | `terminator` | `~/.config/terminator` |
 | `tmux` | `~/.tmux.conf` |
+| `uv` | `~/.config/uv` |
 | `vim` | `~/.vimrc` |
 | `x11` | `.Xresources`、`.Xmodmap`、`.xinitrc` 等 |
 | `yay` | `~/.config/yay` |
