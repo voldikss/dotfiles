@@ -141,3 +141,7 @@ export KUBECONFIG=~/.kube/config # Added by k3s-ansible
 . <(kubectl completion bash)  # Added by k3s-ansible
 
 source /home/alan/.config/broot/launcher/bash/br
+# >>> clashctl >>>
+export CLASHCTL_HOME=/home/alan/.clashctl
+[ -s "$CLASHCTL_HOME/scripts/cmd/clashctl.sh" ] && . "$CLASHCTL_HOME/scripts/cmd/clashctl.sh"
+# <<< clashctl <<<
