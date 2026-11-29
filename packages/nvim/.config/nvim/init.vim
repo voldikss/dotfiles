@@ -41,6 +41,7 @@ set textwidth=0 backspace=2 nrformats=hex formatoptions=cmMj nojoinspaces select
 set hidden autoread autowrite noautowriteall nolinebreak mouse=a modeline whichwrap=b,s,[,]
 set noautochdir write nowriteany writedelay=0 verbose=0 verbosefile= notildeop noinsertmode
 set tags=./tags,../tags,../../tags,../../../tags
+set selection=inclusive
 
 " Clipboard
 set clipboard=unnamed
@@ -333,6 +334,7 @@ command! -nargs=? -complete=customlist,floaterm#cmdline#complete -range Floaterm
 let g:mapleader = ';'
 noremap  H  ^
 noremap  L  $
+vnoremap  L  $h
 " Esc:
 inoremap <C-c> <Esc>
 nnoremap <C-c> <Esc>
