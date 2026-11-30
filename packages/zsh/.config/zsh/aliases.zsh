@@ -144,7 +144,6 @@ alias re=reset
 # filetype
 alias gz='tar -xzvf'
 alias tgz='tar -xzvf'
-alias zip='unzip'
 alias bz2='tar -xjvf'
 alias untar='tar -zxvf'
 
