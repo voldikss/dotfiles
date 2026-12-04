@@ -300,7 +300,6 @@ require('lazy').setup({
         'coc-svg',
         'coc-tag',
         'coc-tasks',
-        'coc-toml',
         'coc-translator',
         'coc-tsserver',
         'coc-vimlsp',
