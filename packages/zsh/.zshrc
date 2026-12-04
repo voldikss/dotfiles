@@ -202,3 +202,8 @@ source /home/alan/.config/broot/launcher/bash/br
 export CLASHCTL_HOME=/home/alan/.clashctl
 [ -s "$CLASHCTL_HOME/scripts/cmd/clashctl.sh" ] && . "$CLASHCTL_HOME/scripts/cmd/clashctl.sh"
 # <<< clashctl <<<
+
+# QODER_DISPATCHER_PATH v1
+path=("$HOME/.qoder/entry" ${path:#"$HOME/.qoder/entry"})
+export PATH
+# END QODER_DISPATCHER_PATH v1
